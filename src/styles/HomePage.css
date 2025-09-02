@@ -1,0 +1,299 @@
+.homepage-box {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--color-fondo);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 40px 32px;
+  margin-bottom: 32px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.homepage-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+}
+
+.pedido-resumen,
+.carrito-box {
+  flex: 2;
+  background: var(--color-superficie);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  padding: 1.2rem 1rem;
+  margin-bottom: 1.2rem;
+  transition: background 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+body.dark-mode .pedido-resumen,
+body.dark-mode .carrito-box {
+  background: var(--color-fondo);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+.pedido-resumen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 180px;
+}
+
+.servicio-mesa {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 180px;
+}
+
+.servicio-btn {
+  background: var(--color-acento);
+  color: var(--color-fondo);
+  border: none;
+  border-radius: 8px;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: background 0.2s;
+}
+
+.servicio-btn:hover {
+  background: var(--color-primario);
+  color: var(--color-fondo);
+}
+
+.pedido-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+  justify-content: center;
+  width: 100%;
+}
+
+.pedido-btn,
+.pagar-btn,
+.confirmar-btn {
+  background: var(--color-acento);
+  color: var(--color-fondo);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+  display: block;
+}
+
+body.dark-mode .pedido-btn,
+body.dark-mode .pagar-btn,
+body.dark-mode .confirmar-btn {
+  background: var(--color-secundario);
+  color: var(--color-fondo);
+  border: 1px solid var(--color-muted);
+}
+
+.pedido-btn.confirm {
+  background: var(--color-acento);
+  color: #fff;
+  font-weight: 500;
+  border: 2px solid var(--color-acento);
+  font-size: 1.18rem;
+  padding: 16px 32px;
+  max-width: none;
+}
+
+.pedido-btn.confirm:hover {
+  background: var(--color-primario);
+  color: #fff;
+}
+
+.pedido-btn.pagar {
+  background: var(--color-primario);
+  color: #fff;
+  margin-top: 18px;
+  align-self: flex-start;
+  font-weight: bold;
+  border: 2px solid var(--color-primario);
+  box-shadow: 0 2px 8px rgba(183, 28, 28, 0.10);
+  padding: 16px 32px;
+}
+
+.pedido-btn.pagar:hover {
+  background: var(--color-acento);
+  color: var(--color-secundario);
+}
+
+.carrito-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.carrito-box .pedido-btns {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+}
+
+.homepage-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.homepage-actions .pedido-btn.pagar {
+  align-self: flex-start;
+}
+
+.homepage-actions .pedido-btns {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.resumen-box h3,
+.acciones-box h3 {
+  color: var(--color-acento);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  text-align: left;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--color-acento);
+  width: 100%;
+}
+
+body.dark-mode .resumen-box h3,
+body.dark-mode .acciones-box h3 {
+  color: var(--color-primario);
+  border-bottom: 2px solid var(--color-primario);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.pagar-btn:hover {
+  background: var(--color-acento-hover, #e0b800);
+  color: var(--color-fondo);
+}
+
+body.dark-mode .pagar-btn:hover {
+  background: var(--color-secundario-hover, #444);
+  color: var(--color-fondo);
+}
+
+.pedido-btn.pagar {
+  flex: 1;
+  width: auto !important;
+  max-width: 300px;
+  min-width: 160px;
+  margin: 0 auto;
+}
+
+.servicios-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.servicios-btns button {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .homepage-box {
+    padding: 24px 10px;
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+  }
+
+  .pedido-resumen,
+  .carrito-box {
+    padding: 0.8rem 0.7rem;
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+
+  .servicio-mesa {
+    min-width: unset;
+    margin-bottom: 10px;
+  }
+
+  .homepage-actions {
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .pedido-btns {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .homepage-box {
+    padding: 10px 2px;
+    font-size: 0.98rem;
+    margin-bottom: 8px;
+  }
+
+  .pedido-resumen,
+  .carrito-box {
+    padding: 0.5rem 0.4rem;
+    border-radius: 7px;
+    font-size: 0.97rem;
+  }
+
+  .homepage-actions {
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .pedido-btn,
+  .pagar-btn,
+  .confirmar-btn {
+    font-size: 0.97rem;
+    padding: 8px 12px;
+  }
+
+  .homepage-flex {
+    flex-direction: column !important;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .resumen-box,
+  .acciones-box {
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
